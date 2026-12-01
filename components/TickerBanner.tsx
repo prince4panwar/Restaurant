@@ -1,12 +1,9 @@
+import { dishes } from "@/data/dishes";
+
 const items = [
-  "Truffle Mushroom Pizza",
-  "Spicy Paneer Pasta",
-  "Cheese Burst Burger",
-  "Garden Fresh Salad",
-  "BBQ Chicken Pizza",
-  "Classic Margherita",
-  "Fresh Ingredients",
-  "Cooked With Love",
+  ...dishes.slice(0, 8).map((dish) => dish.name),
+  "Free delivery over $40",
+  "Cooked with love",
 ];
 
 export default function TickerBanner() {
