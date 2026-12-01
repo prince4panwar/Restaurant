@@ -874,6 +874,30 @@ input[type="range"]::-moz-range-thumb {
   color: #fff;
 }
 
+/* ══ Photo scrims ═════════════════════════════════════════════════════════
+   Text layered over a photo keeps its dark gradient scrim in both themes,
+   so its copy must stay light instead of flipping to the light-theme ink. */
+[data-theme="light"] .on-scrim {
+  color: #fff;
+}
+
+[data-theme="light"] .on-scrim :is(.text-white, .text-white\/70, .text-white\/80) {
+  color: #fff;
+}
+
+[data-theme="light"] .on-scrim :is(.text-white\/50, .text-white\/55, .text-white\/60) {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="light"] .on-scrim :is(.text-orange-200, .text-orange-300, .text-orange-300\/90) {
+  color: #fdba74;
+}
+
+[data-theme="light"] .on-scrim:hover .group-hover\:text-orange-300,
+[data-theme="light"] .on-scrim:hover .group-hover\:text-orange-400 {
+  color: #fed7aa;
+}
+
 /* ══ Smooth theme switching ═══════════════════════════════════════════════ */
 @media (prefers-reduced-motion: no-preference) {
   html[data-theme-switching] *,

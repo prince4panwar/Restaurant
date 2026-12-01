@@ -38,7 +38,7 @@ function CategoryTile({ category, index }: { category: Category; index: number }
         href={`/menu?category=${encodeURIComponent(category)}`}
         onMouseMove={handleMove}
         onMouseLeave={() => setTilt({ x: 0, y: 0, mx: 50, my: 50 })}
-        className="group relative flex h-full flex-col justify-end overflow-hidden rounded-[1.5rem] border border-white/[0.08] p-5"
+        className="on-scrim group relative flex h-full flex-col justify-end overflow-hidden rounded-[1.5rem] border border-white/[0.08] p-5"
         style={{
           transform: `perspective(900px) rotateX(${tilt.x}deg) rotateY(${tilt.y}deg)`,
           transformStyle: "preserve-3d",
