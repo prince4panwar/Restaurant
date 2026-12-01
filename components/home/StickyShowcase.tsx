@@ -12,6 +12,7 @@ import {
 } from "framer-motion";
 import { ArrowRight, Flame, Leaf, Timer } from "lucide-react";
 import { dishes } from "@/data/dishes";
+import { scrollToPosition } from "@/lib/scroll";
 import { formatPrice } from "@/lib/format";
 import Stars from "@/components/ui/Stars";
 
@@ -94,7 +95,7 @@ export default function StickyShowcase() {
                       const node = wrapRef.current;
                       if (!node) return;
                       const top = node.offsetTop + (node.offsetHeight - window.innerHeight) * (index / 2.2);
-                      window.scrollTo({ top, behavior: "smooth" });
+                      scrollToPosition(top);
                     }}
                     aria-pressed={active}
                     className={`flex w-full items-start gap-3.5 rounded-2xl border p-3.5 text-left transition-all duration-500 ${

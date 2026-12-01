@@ -10,6 +10,7 @@ import { useCart } from "@/hooks/useCart";
 import { useWishlist } from "@/hooks/useWishlist";
 import { useLockBodyScroll } from "@/hooks/useLockBodyScroll";
 import { formatPrice } from "@/lib/format";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 
 type SearchOverlayProps = {
   open: boolean;
@@ -63,7 +64,7 @@ export function SearchOverlay({ open, onClose }: SearchOverlayProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25 }}
-          className="fixed inset-0 z-[70] overflow-y-auto bg-[#050505]/85 backdrop-blur-xl"
+          className="surface-scrim fixed inset-0 z-[70] overflow-y-auto backdrop-blur-xl"
           role="dialog"
           aria-modal="true"
           aria-label="Search the menu"
@@ -231,7 +232,7 @@ export default function Navbar() {
         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
           scrolled || mobileOpen || searchOpen
-            ? "border-b border-white/[0.07] bg-[#070707]/85 backdrop-blur-xl"
+            ? "surface-nav border-b border-white/[0.07] backdrop-blur-xl"
             : "border-b border-transparent bg-transparent"
         }`}
       >
@@ -328,6 +329,8 @@ export default function Navbar() {
           </ul>
 
           <div className="hidden items-center gap-2 md:flex">
+            <ThemeToggle />
+
             <button
               type="button"
               onClick={() => {
@@ -446,7 +449,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-[#070707]/97 px-6 pb-10 pt-24 backdrop-blur-2xl md:hidden"
+            className="surface-sheet fixed inset-0 z-40 flex flex-col overflow-y-auto px-6 pb-10 pt-24 backdrop-blur-2xl md:hidden"
           >
             <ul className="flex flex-col divide-y divide-white/[0.06]">
               {navLinks.map((link, index) => (
@@ -480,6 +483,8 @@ export default function Navbar() {
                 </Link>
               ))}
             </div>
+
+            <ThemeToggle variant="row" className="mt-8" />
 
             <div className="mt-8 flex flex-col gap-3">
               <Link

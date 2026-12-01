@@ -236,7 +236,7 @@ function MenuFilters({ params }: { params: SearchParams }) {
             <select
               value={sort}
               onChange={(event) => setSort(event.target.value as SortKey)}
-              className="rounded-xl border border-white/10 bg-[#0d0d0e] px-2.5 py-2 text-xs text-white outline-none focus:border-orange-400/50"
+              className="surface-select rounded-xl border border-white/10 px-2.5 py-2 text-xs text-white outline-none focus:border-orange-400/50"
             >
               {sortOptions.map((option) => (
                 <option key={option.value} value={option.value}>

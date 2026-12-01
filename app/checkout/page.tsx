@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { scrollToTop } from "@/lib/scroll";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowLeft,
@@ -96,7 +97,7 @@ export default function CheckoutPage() {
   const goNext = () => {
     if (!validate(step)) return;
     setStep((current) => Math.min(steps.length - 1, current + 1));
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollToTop();
   };
 
   const goBack = () => setStep((current) => Math.max(0, current - 1));
@@ -125,7 +126,7 @@ export default function CheckoutPage() {
     addOrder(order);
     setPlaced(order);
     cart.clearCart();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollToTop();
   };
 
   if (placed) {

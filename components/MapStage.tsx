@@ -12,7 +12,7 @@ export default function MapStage() {
       <div className="pointer-events-none absolute inset-[8%] rounded-full bg-orange-500/20 blur-[80px] animate-glow" />
 
       <motion.div
-        className="absolute inset-[6%] overflow-hidden rounded-[2rem] border border-white/10 bg-[#0b0f0d] shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]"
+        className="absolute inset-[6%] overflow-hidden rounded-[2rem] surface-map border border-white/10 shadow-[0_50px_120px_-40px_rgba(0,0,0,0.9)]"
         style={{ rotateZ: -7 }}
         animate={{ rotateX: [24, 29, 24], y: [0, -10, 0] }}
         transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}

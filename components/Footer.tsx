@@ -38,7 +38,7 @@ const socials = [
 
 export default function Footer() {
   return (
-    <footer className="relative z-10 mt-10 overflow-hidden border-t border-white/[0.07] bg-[#080808]">
+    <footer className="relative z-10 mt-10 overflow-hidden surface-footer border-t border-white/[0.07]">
       <div className="pointer-events-none absolute -left-20 bottom-0 h-56 w-56 rounded-full bg-orange-600/10 blur-[90px] animate-glow" />
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-20 [mask-image:radial-gradient(ellipse_at_50%_100%,black,transparent_70%)]" />
 

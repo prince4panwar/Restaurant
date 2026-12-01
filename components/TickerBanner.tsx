@@ -8,7 +8,7 @@ const items = [
 
 export default function TickerBanner() {
   return (
-    <div className="relative z-10 border-y border-white/[0.07] bg-[#0c0c0d] py-4">
+    <div className="relative z-10 surface-ticker border-y border-white/[0.07] py-4">
       <div className="ticker-mask overflow-hidden">
         <div className="flex w-max animate-marquee items-center">
           {[...items, ...items].map((item, index) => (

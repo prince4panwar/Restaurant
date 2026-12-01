@@ -56,7 +56,7 @@ export default function CartDrawer() {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", stiffness: 320, damping: 34 }}
-            className="absolute right-0 top-0 flex h-full w-full max-w-md flex-col border-l border-white/10 bg-[#0a0a0b]"
+            className="absolute right-0 top-0 flex h-full w-full max-w-md flex-col surface-panel border-l border-white/10"
           >
             <header className="flex items-center justify-between border-b border-white/[0.07] px-5 py-4">
               <div className="flex items-center gap-2.5">
@@ -196,7 +196,7 @@ export default function CartDrawer() {
             </div>
 
             {cart.items.length > 0 ? (
-              <footer className="border-t border-white/[0.07] bg-[#0b0b0c] px-5 py-4">
+              <footer className="surface-panel-2 border-t border-white/[0.07] px-5 py-4">
                 <form onSubmit={handlePromo} className="flex gap-2">
                   <div className="flex flex-1 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3">
                     <Tag className="h-3.5 w-3.5 text-white/35" />

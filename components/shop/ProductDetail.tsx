@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { scrollToId } from "@/lib/scroll";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -209,7 +210,7 @@ export default function ProductDetail({ product, related }: { product: Product; 
               type="button"
               onClick={() => {
                 setTab("Reviews");
-                document.getElementById("product-tabs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                scrollToId("product-tabs");
               }}
               className="mt-3 flex items-center gap-2 text-left"
             >
